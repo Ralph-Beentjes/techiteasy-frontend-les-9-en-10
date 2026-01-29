@@ -1,0 +1,46 @@
+/*TV Stock*/
+
+.televisionsSold {
+    color: green;
+    font-size: 28px;
+}
+
+.televisionsBought {
+    color: blue;
+    font-size: 28px;
+}
+
+.televisionsInStock {
+    color: orange;
+    font-size: 28px;
+}
+
+/*Best Selling TV*/
+
+.bestSellingTvInfo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border: black dashed 2px;
+    background-color: lightgrey;
+    gap: 30px;
+    padding: 20px;
+    margin: 0px 20px;
+}
+
+.televisionName {
+    font-size: 24px;
+}
+
+.televisionPrice {
+    font-size: 28px;
+}
+
+.televisionSizes {
+    font-size: 16px;
+}
+
+p img {
+    width: 12px;
+    height: 12px;
+}
