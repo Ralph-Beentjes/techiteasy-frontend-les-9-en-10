@@ -6,8 +6,10 @@ import {bestSellingTvInfo} from "./helpers/bestSellingTvInfo.js";
 import {televisionPrice} from "./helpers/televisionPrice.js";
 import {availableSizes} from "./helpers/availableSizes.js";
 import {bestSellingTv} from "./constants/inventory.js";
+import {inventory} from "./constants/inventory.js";
 import checkIcon from './assets/check.png';
 import notIcon from './assets/minus.png';
+import showOutcomeInConsole from './constants/oefenbestand.js';
 
 function handleClickMostSold(){
     console.log('Meest verkocht eerst');
@@ -22,6 +24,8 @@ function handleClickBestForSport(){
 }
 
 function App() {
+
+    showOutcomeInConsole();
 
     return (
     <>
@@ -41,6 +45,11 @@ function App() {
                 <p><img src={checkIcon} alt="check icoon" /> wifi <img src={notIcon} alt="minus-icoontje" /> speech <img src={checkIcon} alt="check icoon" /> hdr <img src={checkIcon} alt="check icoon" /> bluetooth <img src={notIcon} alt="minus-icoontje" /> ambilight</p>
             </div>
         </div>
+        <ul>
+            {inventory.map((tv) => {
+                return <li>{tv.brand}</li>
+            })}
+        </ul>
         <button type="button" onClick={handleClickMostSold}>Meest verkocht eerst</button>
         <button type="button" onClick={handleClickCheapestFirst}>Goedkoopste eerst</button>
         <button type="button" onClick={handleClickBestForSport}>Meest geschikt voor sport eerst</button>
