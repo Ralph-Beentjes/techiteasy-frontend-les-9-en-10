@@ -9,3 +9,13 @@ export function availableSizes(){
 
     return availableSizes;
 }
+
+export function availableSizesTvList(tv){
+    let availableSizes = '';
+
+    for (let i = 0; i < tv.availableSizes.length; i++){
+        availableSizes += tv.availableSizes[i] + ' inches (' + Math.round(tv.availableSizes[i] * 2.54) + ' cm) | ';
+    }
+
+    return availableSizes;
+}
